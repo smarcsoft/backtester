@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(sqlite3:*)",
+      "Bash(lsof:*)",
+      "Bash(kill:*)",
+      "Bash(eb list:*)",
+      "Bash(eb logs:*)",
+      "Bash(grep:*)",
+      "Bash(eb status:*)",
+      "Bash(tail:*)",
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "Bash(aws elasticbeanstalk describe-environments:*)",
+      "Bash(eb config:*)",
+      "Bash(aws elbv2 describe-load-balancers:*)"
+    ]
+  }
+}
